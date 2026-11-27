@@ -1,0 +1,134 @@
+{
+  "studioName": "P.M.A · Private Mobile Apps",
+  "authorName": "Oudani Rabi",
+  "authorHandle": "The Darkmind Dev",
+  "contactEmail": "ra.oudani.es@gmail.com",
+  "appName": "Al-Dhikra (الذِّكْرَ)",
+  "latestVersion": "1.7",
+  "versionCode": 9,
+  "releaseDate": "2026-11-25",
+  "apkSize": "25.38 MB",
+  "minAndroid": "Android 8.0+ (API 26–35) • Phone, Tablet & Android TV",
+  "apkDownloadUrl": "https://github.com/OUDANIRABI/oudanirabi.github.io/releases/download/v1.7/Al-Dhikra-v1.7-signed.apk",
+  "sha256Fingerprint": "5F:26:18:39:05:A3:10:0F:B9:59:16:9B:0E:0B:10:0E:69:CB:3D:CA:C9:5E:60:2A:41:60:13:A6:8E:48:9C:26",
+  "announcement": {
+    "en": "New Release: Al-Dhikra v1.7 is live — Fixed AI Replies (Zero Cutoffs, 100% Pure 4-Lang Responses) & Ultra-Fast Streaming Voice Call.",
+    "ar": "إصدار جديد: تطبيق الذِّكْرَ 1.7 متاح الآن — إصلاح جذري لردود الذكاء الاصطناعي كاملة وبوضوح تام + مكالمة صوتية فائقة السرعة.",
+    "fr": "Nouveau : Al-Dhikra v1.7 disponible — Réponses IA complètes sans coupure en 4 langues & Appel Vocal Streaming Ultra-Rapide.",
+    "es": "Nuevo: Al-Dhikra v1.7 ya disponible — Respuestas IA completas sin cortes en 4 idiomas y Llamada de Voz Ultrarrápida."
+  },
+  "releases": [
+    {
+      "version": "1.7",
+      "date": "November 2026",
+      "badge": "LATEST STABLE",
+      "highlights": {
+        "en": [
+          "Major AI Reply Fix (MiniMax-M2.7-highspeed, 4096 token budget): eliminated mid-sentence cutoffs, thinking-draft leakage, and mixed-script artifacts across AR, FR, ES & EN.",
+          "Ultra-Fast Hands-Free Voice Call: skips slow remote HTTP waits (<20ms local SQLite RAG) and streams Speech-2.6-Turbo audio sentence-by-sentence while generating, with faster mic endpointing.",
+          "Added direct Listen / Stop button inside every AI bubble with natural-speech punctuation sanitization."
+        ],
+        "ar": [
+          "إصلاح جذري لردود المساعد الذكي (MiniMax-M2.7-highspeed، ميزانية 4096 رمز): إنهاء تام لانقطاع الردود أو تشويشها وضمان عربية صافية ومفهومة 100%.",
+          "مكالمة صوتية فائقة السرعة: بحث فوري في قاعدة القرآن المحلية (<20ms) وتدفق صوتي مباشر عبر Speech-2.6-Turbo جملةً بجملة أثناء توليد الإجابة.",
+          "إضافة زر الاستماع والإيقاف مباشرة داخل كل فقاعة رد مع تنظيف ذكي لعلامات الترقيم والرموز لنطق طبيعي صافٍ."
+        ],
+        "fr": [
+          "Correctif majeur de l'IA (MiniMax-M2.7-highspeed, budget 4096 tokens) : suppression définitive des réponses coupées, notes internes et mélanges de langues en AR, FR, ES et EN.",
+          "Appel Vocal Mains-Libres Ultra-Rapide : RAG SQLite instantané (<20ms) et lecture neurale Speech-2.6-Turbo en streaming phrase par phrase pendant la génération.",
+          "Ajout du bouton Écouter / Stop directement dans chaque bulle de réponse avec formatage vocal naturel."
+        ],
+        "es": [
+          "Corrección integral de la IA (MiniMax-M2.7-highspeed, presupuesto 4096 tokens): elimina cortes a mitad de frase, borradores internos y palabras mezcladas en AR, FR, ES y EN.",
+          "Llamada de Voz Manos Libres Ultrarrápida: RAG SQLite local instantáneo (<20ms) y audio neuronal Speech-2.6-Turbo en tiempo real frase a frase.",
+          "Botón directo de Escuchar / Detener en cada mensaje con limpieza avanzada para una pronunciación fluida."
+        ]
+      }
+    },
+    {
+      "version": "1.6",
+      "date": "November 2026",
+      "badge": "STABLE",
+      "highlights": {
+        "en": [
+          "Upgraded Al-Dhikra AI to MiniMax-M3.1-Flash + Speech-2.6-Turbo Studio Neural Voice (Native Arabic, French, Spanish & English).",
+          "Integrated 11-track authentic MakkahLive Morning, Evening & Sleep Adhkar MP3 playlist with 1-tap offline caching.",
+          "8-page Interactive Visual App Guide with live 4-language selector on first launch & inside Settings.",
+          "Replaced flat illustrations with real high-resolution photography (Makkah Kaaba, Hassan II Dawn Arches, Mamluk Quran).",
+          "Locked media transport controls (Prev / Play / Next) to universal LTR orientation across all 3 audio players."
+        ],
+        "ar": [
+          "ترقية مساعد الذِّكْرَ إلى MiniMax-M3.1-Flash مع نطق صوتي طبيعي فائق الجودة بالعربية والفرنسية والإسبانية والإنجليزية.",
+          "دمج قائمة الأذكار الصوتية (11 مقطعاً من MakkahLive للصباح والمساء والنوم) مع التحميل للاستماع بدون إنترنت.",
+          "دليل تفاعلي مصوّر من 8 صفحات يشرح كل قسم بالتفصيل مع اختيار اللغة منذ اللحظة الأولى.",
+          "تحديث صور الأقسام بصور فوتوغرافية حقيقية عالية الدقة (الكعبة المشرفة، أقواس مسجد الحسن الثاني، ومخطوط قرآني مملوكي).",
+          "ضبط أزرار التقديم والتأخير في جميع المشغلات الصوتية لتعمل بالاتجاه الصحيح دائماً."
+        ],
+        "fr": [
+          "Mise à niveau de l'IA vers MiniMax-M3.1-Flash + voix neuronale studio Speech-2.6-Turbo (Arabe, Français, Espagnol, Anglais).",
+          "Playlist audio Adhkar intégrée de 11 pistes (MakkahLive : Al-Afasy, Abbad, Jibril) avec téléchargement hors-ligne.",
+          "Guide interactif illustré de 8 pages avec sélection immédiate de la langue au démarrage.",
+          "Photographies réelles haute résolution (Kaaba à La Mecque, arches Hassan II à l'aube, manuscrit coranique mamelouk).",
+          "Correction universelle de l'orientation des boutons Précédent / Suivant sur les 3 lecteurs audio."
+        ],
+        "es": [
+          "Actualización de IA a MiniMax-M3.1-Flash + voz neuronal de estudio Speech-2.6-Turbo (Árabe, Francés, Español e Inglés).",
+          "Playlist integrada de 11 pistas MP3 de Adhkar (MakkahLive) con descarga sin conexión en un toque.",
+          "Guía interactiva visual de 8 páginas con selector de idioma en la pantalla de bienvenida.",
+          "Fotografías reales de alta resolución (Kaaba en La Meca, arcos Hassan II al amanecer y manuscrito coránico mameluco).",
+          "Orientación universal LTR en los controles Anterior / Siguiente de todos los reproductores."
+        ]
+      }
+    },
+    {
+      "version": "1.5",
+      "date": "November 2026",
+      "badge": "PRECISION & UX",
+      "highlights": {
+        "en": [
+          "Redesigned Smart Settings Hub with 4 one-tap quick hero actions and 6 clean expandable accordion cards.",
+          "Precision Qibla Astrolabe overhaul: rotating True North rose, upright tilt remapping, center spirit-level bubble & magnetic μT interference detector."
+        ],
+        "ar": [
+          "إعادة تصميم شاملة لتبويب الإعدادات الذكية مع 4 أزرار وصول سريع و6 بطاقات منظمة قابلة للطي.",
+          "تطوير بوصلة القبلة الفلكية بدقة الشمال الحقيقي وميزان التسوية المركزي وكاشف التداخل المغناطيسي."
+        ],
+        "fr": [
+          "Refonte complète des Réglages Intelligents avec 4 boutons rapides et 6 sections accordéon épurées.",
+          "Boussole Qibla Astrolabe haute précision avec rose du Nord Vrai rotative, niveau à bulle et détecteur magnétique."
+        ],
+        "es": [
+          "Rediseño completo de Ajustes Inteligentes con 4 botones rápidos y 6 secciones desplegables limpias.",
+          "Brújula Qibla Astrolabio de alta precisión con Norte Verdadero rotatorio, nivel de burbuja y detector magnético."
+        ]
+      }
+    },
+    {
+      "version": "1.4",
+      "date": "November 2026",
+      "badge": "LOSSLESS HD & SALAT",
+      "highlights": {
+        "en": [
+          "Upgraded all 4 Mushaf editions to 100% lossless HD (Madinah 1920×3106px, Moroccan Warsh, Full-HD Tajweed V4, Qaloon).",
+          "Added Smart Per-Salat Alert Controls (Silent / Vibrate / Custom Athan / Spoken Voice independently for each prayer).",
+          "Redesigned single-screen ergonomic 3D Tasbih & modernized Athan/Pinned notifications."
+        ],
+        "ar": [
+          "ترقية المصاحف الأربعة إلى جودة HD فائقة بدون أي ضغط يفقد الوضوح (المدينة 1920px، المحمدي ورش، التجويد الملون، قالون).",
+          "إضافة زر التحكم الذكي المستقل لكل صلاة (صامت / اهتزاز / أذان مخصص / إعلان صوتي لكل فرض على حدة).",
+          "تصميم المسبحة التفاعلية في شاشة واحدة متجاوبة وتحديث إشعارات الأذان والمواقيت المثبتة."
+        ],
+        "fr": [
+          "Passage des 4 Mushafs en qualité HD 100% sans perte (Médine 1920px, Warsh Marocain, Tajwid Full-HD, Qaloon).",
+          "Contrôle d'alerte intelligent par prière (Silencieux, Vibreur, Adhan personnalisé ou Voix par prière).",
+          "Tasbih 3D ergonomique sur un seul écran et nouvelles notifications modernes."
+        ],
+        "es": [
+          "Mejora de los 4 Mushafs a calidad HD 100% sin pérdida (Medina 1920px, Warsh Marroquí, Tajweed Full-HD, Qaloon).",
+          "Control inteligente independiente por cada oración (Silencio, Vibración, Adhan personalizado o Voz).",
+          "Tasbih 3D en una sola pantalla y notificaciones renovadas."
+        ]
+      }
+    }
+  ]
+}
